@@ -14,15 +14,14 @@ export function RecursiveRow({
   level,
   getRowColor,
 }: RecursiveRowProps) {
-  const [opened, setOpened] = useState(true); // Default to expanded as in image
+  const [opened, setOpened] = useState(true);
   const hasChildren = account.children && account.children.length > 0;
 
   const rowBgColor = getRowColor(account.type, level);
 
   const isRoot = level === 0;
 
-  // Font styles
-  const textColor = isRoot ? "black" : "#005398"; // Deep blue for accounts, black for roots
+  const textColor = isRoot ? "black" : "#005398";
   const fontWeight = isRoot || hasChildren ? 600 : 400;
 
   return (

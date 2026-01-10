@@ -8,10 +8,7 @@ interface TreeTableProps {
 
 export function TreeTable({ data }: TreeTableProps) {
   const getRowColor = (type: string, level: number) => {
-    // Colors matched approximately to images
-    // Level 0 gets the strong color, children get lighter or white?
-    // In the image, it seems the whole section has a stripe or tint.
-    // Let's try giving a subtle tint to everything based on root type.
+    
 
     if (level === 0) {
       switch (type) {
@@ -29,14 +26,14 @@ export function TreeTable({ data }: TreeTableProps) {
           return "white";
       }
     }
-    return "white"; // Keep children white for contrast or could use very light tint
+    return "white";
   };
 
   return (
-    <Card shadow="sm" padding={0} radius="md" withBorder>
+    <Card shadow="sm" padding={5} radius="md" withBorder>
       <ScrollArea>
         <Table verticalSpacing="xs" withRowBorders highlightOnHover>
-          <Table.Thead bg="gray.1">
+          <Table.Thead bg="gray.2">
             <Table.Tr>
               <Table.Th w="60%">Accounts</Table.Th>
               <Table.Th w="20%" style={{ textAlign: "center" }}>
