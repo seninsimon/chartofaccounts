@@ -11,6 +11,7 @@ export interface Account {
     isActive: boolean;
     children?: Account[];
     level?: number;
+    isDraggable?: boolean;
 }
 
 export interface CategoryStats {

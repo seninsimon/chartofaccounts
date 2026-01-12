@@ -9,6 +9,7 @@ export const mockAccounts: Account[] = [
         acType: '',
         balance: 0,
         isActive: true,
+        isDraggable: false,
         children: [
             {
                 id: 'fixed_assets',
@@ -77,7 +78,7 @@ export const mockAccounts: Account[] = [
                         balance: 0,
                         isActive: true,
                         children: [
-                            { id: 'ar', code: 'AR', name: 'ACCOUNT RECEIVABLE', type: 'Asset', acType: 'AR', balance: 0, isActive: true },
+                            { id: 'ar', code: 'AR', name: 'ACCOUNT RECEIVABLE', type: 'Asset', isDraggable: false, acType: 'AR', balance: 0, isActive: true },
                             { id: '1811', code: '1811', name: 'INTERCOMPANY CONTROL ACCOUNT - TRADING', type: 'Asset', acType: 'GL', balance: 0, isActive: true },
                         ]
                     }
@@ -93,6 +94,7 @@ export const mockAccounts: Account[] = [
         acType: '',
         balance: 0,
         isActive: true,
+        isDraggable: false,
         children: [
             {
                 id: 'current_liabilities',
@@ -117,6 +119,7 @@ export const mockAccounts: Account[] = [
         acType: '',
         balance: 0,
         isActive: true,
+        isDraggable: false,
         children: [
             { id: 'partners_capital', code: '', name: 'PARTNER\'S CAPITAL ACCOUNT', type: 'Capital', acType: '', balance: 0, isActive: true, children: [] },
             { id: 'retained_earnings', code: '', name: 'RETAINED EARNINGS', type: 'Capital', acType: '', balance: 0, isActive: true, children: [] }
@@ -130,6 +133,7 @@ export const mockAccounts: Account[] = [
         acType: '',
         balance: 0,
         isActive: true,
+        isDraggable: false,
         children: []
     },
     {
@@ -140,6 +144,7 @@ export const mockAccounts: Account[] = [
         acType: '',
         balance: 0,
         isActive: true,
+        isDraggable: false,
         children: []
     }
 ];

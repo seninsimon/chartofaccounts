@@ -6,6 +6,7 @@ import {
   ThemeIcon,
   Button,
 } from "@mantine/core";
+import { useState } from "react";
 import {
   IconBuildingBank,
   IconArrowDownRight,
@@ -16,8 +17,11 @@ import {
 } from "@tabler/icons-react";
 import { mockAccounts } from "../../mockData";
 import { TreeTable } from "./TreeTable";
+import type { Account } from "../../types";
 
 export function ChartOfAccounts() {
+  const [accounts, setAccounts] = useState<Account[]>(mockAccounts);
+
   const categories = [
     { type: "Asset", icon: IconBuildingBank, color: "teal", label: "Assets" },
     {
@@ -70,7 +74,7 @@ export function ChartOfAccounts() {
         ))}
       </Group>
 
-      <TreeTable data={mockAccounts} />
+      <TreeTable data={accounts} onDataChange={setAccounts} />
     </Container>
   );
 }
